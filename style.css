@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: rgba(123, 176, 209, 0.679);
+    padding: 150px;
+}
+
+.container {
+    max-width:600px;
+    width:100%;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 30px;
+}
+
+#formulario {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto 60 px auto;
+}
+
+#formulario input[type="tel"],
+#formulario input[type="text"] {
+    flex: 1; 
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+#formulario button {
+    width: 80px; 
+    padding: 8px;
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+    border: 1px solid;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+h2:nth-of-type(2) {
+    margin-top: 60px; 
+}
+
+#buscaContato {
+    padding-left: 8px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-right: 4px;
+    border: 1px solid;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+#resultadoBusca {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #000;
+}
+
+#area-busca, h2 {
+    text-align: center;
+}
+
+form input {
+    padding: 4px;
+    border: 1px solid;
+    border-radius: 10px;
+}
+
+form button{
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+    padding: 4px;
+    border: 1px solid;
+    border-radius: 10px;
+    width: 50px;
+    cursor: pointer;
+}
+
+table{
+    width: 100%;
+    max-width: 600px;
+}
+
+table th{
+    padding: 16px 0;
+ text-align: center;
+border-bottom: 1px solid rgba(0, 0, 0, 0.2)
+}
