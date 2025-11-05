@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Agenda Telefônica</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📞 Agenda Telefônica</h1>
+        </header>
+
+        <form id="formulario">
+            <input type="tel" id="numContato" required placeholder="Número telefone" />
+            <input type="text" id="nomeContato" required placeholder="Nome do Contato" />
+            <button type="submit">Incluir</button>
+            
+        </form>
+
+        <h2>Contatos Cadastrados</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Telefone</th>
+                    <th>Nome</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- contatos serão adicionados aqui -->
+            </tbody>
+        </table>
+
+        <h2>Buscar Contato</h2>
+        <input type="text" id="buscaContato" required placeholder="Digite parte do nome..." />
+        <div id="resultadoBusca"></div>
+    </div>
+
+    <script src="projetofinal.js"></script>
+</body>
+</html>
