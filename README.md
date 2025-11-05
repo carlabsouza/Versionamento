@@ -1,1 +1,1 @@
-docs: Adiciona documentação inicial/arquivo de configuração
+docs: Adiciona a documentação inicial
